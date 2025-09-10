@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Notes</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header-wrapper">
+          <a href="" class="logo">
+            <img class="logo-img" src="./images/notes-1.png" alt="" />
+          </a>
+          <div class="notes-count">Всего заметок: 0</div>
+        </div>
+        <hr class="border" />
+      </div>
+    </header>
+
+    <section class="form-notes">
+      <div class="container">
+        <div class="form-wrapper">
+          <form class="form">
+            <label>Название заметки</label>
+            <input
+              type="text"
+              placeholder="Напишите название новой заметки..."
+              class="new-note"
+            />
+
+            <div class="form-row">
+              <div class="textarea-wrapper">
+                <label>Описание новой заметки</label>
+                <textarea
+                  class="note-desc"
+                  placeholder="Напишите описание новой заметки..."
+                ></textarea>
+              </div>
+
+              <div class="colors-wrapper">
+                <p class="colors-text">Выберите цвет заметки</p>
+                <ul class="colors-list">
+                  <li class="color-option">
+                    <div class="circle yellow selected"></div>
+                  </li>
+                  <li class="color-option"><div class="circle green"></div></li>
+                  <li class="color-option"><div class="circle blue"></div></li>
+                  <li class="color-option"><div class="circle red"></div></li>
+                  <li class="color-option">
+                    <div class="circle purple"></div>
+                  </li>
+                </ul>
+                <button class="add-note" type="submit">
+                  + Добавить заметку
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <div class="no-notes">
+      <div class="container-no-notes">
+        <div class="no-notes-wrapper">
+          <p>
+            У вас еще нет ни одной заметки. Заполните поля выше и создайте свою
+            первую заметку!
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <section class="card-section">
+      <div class="notes-container"></div>
+    </section>
+    <script src="./main.js"></script>
+  </body>
+</html>
